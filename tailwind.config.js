@@ -4,14 +4,17 @@ export default {
   theme: {
     extend: {
       colors: {
-        background: "#F8FAFC",
-        surface: "#FFFFFF",
+        // Dark premium palette
+        background: "#07111F",
+        surface: "rgba(255,255,255,0.04)",
+        surfaceSolid: "#0C1A2E",
         primary: "#2563EB",
-        secondary: "#6366F1",
-        accent: "#0F172A",
-        muted: "#64748B",
-        border: "#E2E8F0",
-        text: "#0F172A",
+        secondary: "#4F46E5",
+        accent: "#E2E8F0",
+        muted: "#94A3B8",
+        border: "rgba(255,255,255,0.08)",
+        text: "#E2E8F0",
+        cyan: "#06B6D4",
       },
       fontFamily: {
         heading: ['"General Sans"', "Inter", "system-ui", "sans-serif"],
@@ -26,11 +29,15 @@ export default {
         "2xl": "1.25rem",
         "3xl": "1.75rem",
       },
+      backdropBlur: {
+        xs: "2px",
+      },
       animation: {
         "fade-in": "fadeIn 0.8s ease forwards",
         "float-slow": "float 8s ease-in-out infinite",
         "gradient-shift": "gradientShift 12s ease infinite",
         marquee: "marquee 40s linear infinite",
+        "drift-mesh": "driftMesh 60s linear infinite",
       },
       keyframes: {
         fadeIn: {
@@ -48,6 +55,10 @@ export default {
         marquee: {
           "0%": { transform: "translateX(0)" },
           "100%": { transform: "translateX(-50%)" },
+        },
+        driftMesh: {
+          "0%": { backgroundPosition: "0px 0px" },
+          "100%": { backgroundPosition: "60px 60px" },
         },
       },
     },

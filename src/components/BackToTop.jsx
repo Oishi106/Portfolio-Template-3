@@ -29,7 +29,7 @@ export default function BackToTop() {
           exit={{ opacity: 0, scale: 0.6, y: 20 }}
           whileHover={{ scale: 1.08 }}
           whileTap={{ scale: 0.92 }}
-          className="fixed bottom-6 right-6 z-50 flex h-12 w-12 items-center justify-center rounded-full bg-accent text-white shadow-[0_8px_30px_rgba(15,23,42,0.2)] transition-colors hover:bg-primary"
+          className="fixed bottom-6 right-6 z-50 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-white shadow-[0_8px_30px_rgba(37,99,235,0.45)] transition-colors hover:bg-secondary"
           aria-label="Back to top"
         >
           <FiArrowUp />

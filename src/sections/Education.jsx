@@ -28,7 +28,7 @@ export default function Education() {
                   <div className="absolute left-4 z-10 h-3 w-3 -translate-x-1/2 rounded-full border-2 border-primary bg-background md:left-1/2" />
 
                   <div className="ml-12 md:ml-0 md:w-1/2 md:px-10">
-                    <div className="card-surface p-6 hover:-translate-y-1 hover:border-accent/20 hover:shadow-[0_20px_50px_-20px_rgba(15,23,42,0.15)]">
+                    <div className="card-surface p-6 hover:-translate-y-1 hover:border-accent/20 hover:shadow-[0_20px_50px_-20px_rgba(37,99,235,0.35)]">
                       <span className="eyebrow">{item.period}</span>
                       <h3 className="mt-3 font-heading text-xl font-medium text-accent">{item.title}</h3>
                       <p className="mt-1 text-sm font-medium text-primary">{item.place}</p>

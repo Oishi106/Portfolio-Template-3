@@ -47,8 +47,8 @@ export default function Navbar() {
         <nav
           className={`flex w-full max-w-5xl items-center justify-between rounded-full border px-4 py-2.5 transition-all duration-500 md:px-6 ${
             scrolled
-              ? "border-border bg-surface/80 backdrop-blur-xl shadow-[0_8px_30px_rgba(15,23,42,0.06)]"
-              : "border-transparent bg-surface/40 backdrop-blur-md"
+              ? "border-white/10 bg-[#0C1A2E]/70 backdrop-blur-xl shadow-[0_8px_30px_rgba(0,0,0,0.35)]"
+              : "border-white/[0.06] bg-white/[0.03] backdrop-blur-md"
           }`}
         >
           <button
@@ -83,7 +83,7 @@ export default function Navbar() {
 
           <button
             onClick={() => go("contact")}
-            className="hidden rounded-full bg-accent px-4 py-2 text-xs font-medium text-white transition-colors hover:bg-primary md:inline-flex"
+            className="hidden rounded-full bg-primary px-4 py-2 text-xs font-medium text-white transition-all hover:bg-secondary hover:shadow-[0_8px_20px_rgba(37,99,235,0.4)] md:inline-flex"
           >
             Let's talk
           </button>
@@ -103,7 +103,7 @@ export default function Navbar() {
           initial={false}
           animate={open ? { opacity: 1, y: 0, pointerEvents: "auto" } : { opacity: 0, y: -10, pointerEvents: "none" }}
           transition={{ duration: 0.3 }}
-          className="absolute inset-x-4 top-20 rounded-3xl border border-border bg-surface/90 p-4 backdrop-blur-xl md:hidden"
+          className="absolute inset-x-4 top-20 rounded-3xl border border-white/10 bg-[#0C1A2E]/90 p-4 backdrop-blur-xl md:hidden"
         >
           <ul className="grid grid-cols-2 gap-2">
             {links.map((l) => (

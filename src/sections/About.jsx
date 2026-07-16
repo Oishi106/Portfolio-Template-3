@@ -38,7 +38,7 @@ function AboutCard({ card, index }) {
       className={card.span}
     >
       <TiltCard className="h-full">
-        <div className="card-surface group h-full p-6 hover:-translate-y-1 hover:border-accent/20 hover:shadow-[0_20px_50px_-20px_rgba(15,23,42,0.15)]">
+        <div className="card-surface group h-full p-6 hover:-translate-y-1 hover:border-accent/20 hover:shadow-[0_20px_50px_-20px_rgba(37,99,235,0.35)]">
           <div className="mb-4 flex items-center justify-between">
             <h3 className="font-heading text-lg font-medium text-accent">{card.title}</h3>
             <span className="font-mono text-xs text-muted">0{index + 1}</span>

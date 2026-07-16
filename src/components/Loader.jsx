@@ -4,7 +4,7 @@ import { profile } from "../data/portfolio";
 export default function Loader({ onDone }) {
   return (
     <motion.div
-      className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-accent text-white"
+      className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#07111F] text-white"
       initial={{ opacity: 1 }}
       animate={{ opacity: 1 }}
       exit={{ y: "-100%" }}

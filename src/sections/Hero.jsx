@@ -41,7 +41,7 @@ export default function Hero() {
       {/* Animated background typography */}
       <motion.span
         aria-hidden
-        className="pointer-events-none absolute -top-6 left-1/2 -translate-x-1/2 select-none font-heading text-[28vw] font-bold leading-none text-accent/[0.03]"
+        className="pointer-events-none absolute -top-6 left-1/2 -translate-x-1/2 select-none font-heading text-[28vw] font-bold leading-none text-white/[0.03]"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 0.6, duration: 1 }}
@@ -117,14 +117,14 @@ export default function Hero() {
             transition={{ delay: 0.4, duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
             className="relative mx-auto mt-6 w-full max-w-[18rem] md:mt-16"
           >
-            <div className="relative aspect-[3/4] -rotate-2 rounded-[2rem] border border-border bg-surface p-2 shadow-[0_30px_80px_-20px_rgba(15,23,42,0.25)]">
+            <div className="relative aspect-[3/4] -rotate-2 rounded-[2rem] border border-white/10 bg-white/[0.04] p-2 shadow-[0_30px_80px_-20px_rgba(37,99,235,0.35)] backdrop-blur-md">
               <img
                 src={profile.portrait}
                 alt={profile.name}
                 loading="eager"
                 className="h-full w-full rounded-[1.5rem] object-cover"
               />
-              <div className="absolute -bottom-4 -left-4 rounded-2xl border border-border bg-surface px-4 py-2 text-xs font-medium text-accent shadow-lg">
+              <div className="absolute -bottom-4 -left-4 rounded-2xl border border-white/10 bg-[#0C1A2E]/80 px-4 py-2 text-xs font-medium text-accent shadow-lg backdrop-blur-md">
                 {profile.location}
               </div>
             </div>
